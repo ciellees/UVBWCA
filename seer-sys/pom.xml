@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.seer.server.sys</groupId>
+    <artifactId>seer-sys</artifactId>
+    <packaging>pom</packaging>
+
+    <parent>
+        <groupId>com.seer.parent</groupId>
+        <artifactId>seer-parent</artifactId>
+        <version>1.0</version>
+    </parent>
+
+    <modules>
+        <module>seer-sys-feign</module>
+        <module>seer-sys-server</module>
+        <module>seer-sys-model</module>
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+    </dependencies>
+</project>
