@@ -10,7 +10,7 @@
         <version>1.0</version>
     </parent>
 
-    <groupId>com.seer.server</groupId>
+    <groupId>com.seer.server.dc</groupId>
     <artifactId>seer-dc</artifactId>
     <packaging>pom</packaging>
 

@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <parent>
-        <groupId>com.seer.server</groupId>
+        <groupId>com.seer.server.dc</groupId>
         <artifactId>seer-dc</artifactId>
         <version>1.0</version>
     </parent>
@@ -16,7 +16,7 @@
         <!-- 调用seer-sys-feign的接口，所以需要引入依赖，获取对应的FeignClient类 -->
         <!-- 模块间调用才需要引用feign，若该模块仅有外部调用，可以没有feign，仅server -->
         <dependency>
-            <groupId>com.seer.server</groupId>
+            <groupId>com.seer.server.sys</groupId>
             <artifactId>seer-sys-feign</artifactId>
             <version>1.0</version>
         </dependency>
